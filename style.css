@@ -3421,3 +3421,31 @@ body.transcript-open {
   }
 
 }
+
+/* MOBILE FLICKER DIAGNOSTIC FIX */
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll !important;
+    background-size: auto !important;
+    animation: none !important;
+  }
+
+  body::before,
+  body::after {
+    animation: none !important;
+    filter: none !important;
+    transform: none !important;
+  }
+
+  .hero::before,
+  .hero::after {
+    animation: none !important;
+    filter: none !important;
+  }
+
+  #magic-particles,
+  #green-particles,
+  #mouse-glow {
+    display: none !important;
+  }
+}
